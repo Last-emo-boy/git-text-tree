@@ -1,7 +1,7 @@
 # Git Text Tree
 
 [![Python](https://img.shields.io/badge/python-3.7%2B-blue)](https://www.python.org/)
-[![License](https://img.shields.io/badge/license-MIT-green)](https://opensource.org/licenses/MIT)
+[![License](https://img.shields.io/badge/license-MITNC--1.0-green)](LICENSE)
 [![Downloads](https://img.shields.io/pypi/dm/git-text-tree.svg)](https://pypistats.org/packages/git-text-tree)
 
 **Git Text Tree** 是一款用于扫描 Git 仓库目录并以树状结构展示的命令行工具。它不仅支持 `.gitignore` 过滤规则，还提供文件后缀过滤、跳过大文件、搜索指定字符串等功能，可在文本或 JSON 格式下输出结果，方便进行二次处理与数据分析。
@@ -204,9 +204,9 @@ print(result)  # 以 JSON 形式输出
 
 - 若指定 `--show-content`，则 `content` 字段会包含部分或全部文件内容；若指定 `--search-text`，则 `search_hits` 字段表示匹配的行号。
 
-## 开源许可
+## 许可
 
-本项目以 [MIT License](https://opensource.org/licenses/MIT) 开放源代码，欢迎自由使用与二次开发。
+本项目采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE）。
 
 ## 贡献
 

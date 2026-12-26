@@ -18,7 +18,6 @@ setup(
     url='https://github.com/Last-emo-boy/git-text-tree',
     classifiers=[
         'Programming Language :: Python :: 3',
-        'License :: OSI Approved :: MIT License',
         'Operating System :: OS Independent',
     ],
     python_requires='>=3.6',
@@ -26,5 +25,5 @@ setup(
         'pathspec',
     ],
     include_package_data=True,
-    license='MIT',
+    license='LicenseRef-MITNC-1.0',
 )
